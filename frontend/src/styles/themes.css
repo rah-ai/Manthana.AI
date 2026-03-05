@@ -1,0 +1,42 @@
+/* ═══════════════════════════════════════
+   Manthana.AI — Theme System
+   Warm earthy tones, editorial aesthetic
+   ═══════════════════════════════════════ */
+
+:root,
+[data-theme="dark"] {
+  --bg-primary: #0F0E0D;
+  --bg-surface: #1A1814;
+  --bg-card: #211F1C;
+  --text-primary: #E8E0D5;
+  --text-secondary: #A89880;
+  --text-muted: #6B5E52;
+  --accent-gold: #C9A84C;
+  --accent-gold-hover: #D4B55A;
+  --border: #2E2A25;
+  --shadow: rgba(0, 0, 0, 0.6);
+
+  /* Persona Colors */
+  --color-contrarian: #C0392B;
+  --color-optimist: #27AE60;
+  --color-scientist: #2980B9;
+  --color-ethicist: #F39C12;
+  --color-devils: #8E44AD;
+
+  /* Misc */
+  --radius: 4px;
+  --transition-speed: 0.3s;
+}
+
+[data-theme="light"] {
+  --bg-primary: #F5F0E8;
+  --bg-surface: #EDE8DE;
+  --bg-card: #FFFCF5;
+  --text-primary: #1A1510;
+  --text-secondary: #3D3428;
+  --text-muted: #7A6D5E;
+  --accent-gold: #9A7420;
+  --accent-gold-hover: #7D5F1A;
+  --border: #D0C4AD;
+  --shadow: rgba(0, 0, 0, 0.1);
+}

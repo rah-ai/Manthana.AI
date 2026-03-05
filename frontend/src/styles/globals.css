@@ -1,0 +1,114 @@
+/* ═══════════════════════════════════════
+   Manthana.AI — Global Styles
+   ═══════════════════════════════════════ */
+
+@import "tailwindcss";
+@import "./themes.css";
+@import "./animations.css";
+
+/* ── Base Reset ── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── Typography ── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+.font-editorial {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.font-body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+    font-family: 'DM Mono', 'Fira Code', monospace;
+}
+
+/* ── Scrollbar Styling ── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+/* ── Selection Color ── */
+::selection {
+    background-color: var(--accent-gold);
+    color: var(--bg-primary);
+}
+
+/* ── Focus Styles ── */
+*:focus-visible {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 2px;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+    outline: none;
+}
+
+/* ── Utility ── */
+.text-gold {
+    color: var(--accent-gold);
+}
+
+.bg-surface {
+    background-color: var(--bg-surface);
+}
+
+.bg-card {
+    background-color: var(--bg-card);
+}
+
+.border-theme {
+    border-color: var(--border);
+}
